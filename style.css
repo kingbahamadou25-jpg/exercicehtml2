@@ -1,0 +1,251 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #eef3ec;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  color: #222;
+}
+
+.page {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* 3 points */
+.barre-fenetre {
+  background: #f1f5f1;
+  padding: 10px 15px;
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+.point {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.rouge {
+  background: #ff5f56;
+}
+.jaune {
+  background: #ffbd2e;
+}
+.vert {
+  background: #27c93f;
+}
+.url {
+  margin: auto;
+  background: white;
+  padding: 4px 40px;
+  border-radius: 20px;
+  font-size: 11px;
+  color: #888;
+}
+
+/* HEADER - Notion 1 Flexbox */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  border-bottom: 1px solid #eee;
+}
+.logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 13px;
+}
+.logo-icone {
+  background: #0f4c2e;
+  color: white;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 13px;
+}
+.btn-reserve {
+  background: #0f4c2e !important;
+  color: white !important;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  background: #f9f6ef;
+  padding: 40px 30px;
+  align-items: center;
+}
+.hero-text {
+  flex: 1;
+}
+.sous-titre {
+  color: #0f4c2e;
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+.hero h1 {
+  font-size: 38px;
+  margin: 10px 0;
+  line-height: 1.1;
+}
+.hero p {
+  color: #666;
+  font-size: 14px;
+  margin: 15px 0 25px;
+  max-width: 350px;
+}
+.btn-vert {
+  background: #0f4c2e;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 13px;
+  display: inline-block;
+}
+
+/* Image avec badge - Notion 2 Positionnement */
+.hero-image {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.plat {
+  width: 220px;
+  height: 220px;
+  background: #e8e6d5;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 80px;
+  border: 12px solid white;
+}
+.badge {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: bold;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* SPECIALITES - Notion 3 Grid & 4 Modele de boite */
+.specialites {
+  padding: 30px;
+}
+.titre-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 20px;
+}
+.titre-section h2 {
+  font-size: 22px;
+}
+.info {
+  font-size: 11px;
+  color: #888;
+}
+
+.grille-cartes {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+}
+.carte {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.carte-img {
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+}
+.carte-img.verte {
+  background: #e8f3e8;
+}
+.carte-img.orange {
+  background: #fef0dd;
+}
+.carte-img.peche {
+  background: #fdece2;
+}
+.carte-body {
+  padding: 15px;
+}
+.carte-body h3 {
+  font-size: 14px;
+}
+.carte-body p {
+  font-size: 11px;
+  color: #888;
+  margin: 5px 0 10px;
+}
+.prix {
+  color: #0f4c2e;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+/* FOOTER */
+.footer {
+  background: #0f3522;
+  color: #a8c4b5;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+}
+
+/* Notion 5 Responsive */
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .grille-cartes {
+    grid-template-columns: 1fr;
+  }
+  .footer {
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+  }
+}
